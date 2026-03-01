@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd omikuji-for-dev && npm install && npm run build",
+  "outputDirectory": "omikuji-for-dev/dist",
+  "installCommand": "echo 'skip'"
+}
