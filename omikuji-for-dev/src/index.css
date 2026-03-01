@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  10% {
+    transform: translateX(-7px) rotate(-2deg);
+  }
+  25% {
+    transform: translateX(7px) rotate(2deg);
+  }
+  40% {
+    transform: translateX(-5px) rotate(-1.5deg);
+  }
+  55% {
+    transform: translateX(5px) rotate(1.5deg);
+  }
+  70% {
+    transform: translateX(-3px) rotate(-0.8deg);
+  }
+  85% {
+    transform: translateX(2px) rotate(0.4deg);
+  }
+}
+
+@keyframes reveal {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.6);
+  }
+  70% {
+    transform: scaleY(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+.slip-shaking {
+  animation: shake 0.9s ease-in-out;
+}
+
+.slip-reveal {
+  animation: reveal 0.45s ease-out forwards;
+  transform-origin: top;
+}
